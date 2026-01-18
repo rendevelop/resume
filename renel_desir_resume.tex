@@ -1,0 +1,172 @@
+%-------------------------
+% Resume in LaTeX
+% Author : Renel Desir
+% Based on: Modern Professional Template
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{xcolor}
+
+% Page setup
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Renel Desir} \\ \vspace{1pt}
+    \small (305) 333-1001 $|$ \href{mailto:reneldesir1@gmail.com}{\underline{reneldesir1@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/renel-desir}{\underline{linkedin.com/in/renel-desir}} $|$
+    \href{https://github.com/rendevelop}{\underline{github.com/rendevelop}}
+\end{center}
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: PHP, JavaScript, TypeScript, Python, SQL, HTML/CSS} \\
+     \textbf{Frameworks \& Libraries}{: Laravel, React, Symfony, Tailwind} \\
+     \textbf{Databases}{: MySQL, MongoDB, Redis} \\
+     \textbf{Tools \& Platforms}{: Git, Docker, AWS, Azure, Algolia, Laravel Forge} \\
+     \textbf{PIM \& E-commerce}{: Shopify, BigCommerce, SAP Hybris, Oracle MFCS, Salsify, Akeneo, Mirakl}
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Sitation}{August 2024 -- Present}
+      {Software Engineer}{}
+      \resumeItemListStart
+        \resumeItem{Built and maintained automated data synchronization solutions for Fortune 500 and enterprise clients including GE, Best Buy, Macy's, Mars, Duracell, Energizer, Staples, WD-40, GrayBar, and CarParts.com, managing the transfer of up to 3 million product records across multiple PIM platforms}
+        \resumeItem{Created reusable internal packages and libraries for integrating with major PIM platforms (SAP Hybris, Shopify, BigCommerce, Salsify, Akeneo), standardizing API interactions and improving development velocity across the team}
+        \resumeItem{Designed and implemented AI-powered product submission portal using large language models to automate content generation and submission review, reducing client review-to-publish time by 60\%}
+        \resumeItem{Wrote system design documentation and technical specifications for client projects, translating business requirements into technical solutions}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {Nelnet}{August 2022 -- August 2024}
+      {Software Engineer II}{January 2023 -- August 2024}
+      \resumeItemListStart
+        \resumeItem{Processed over \$500 million in payments for thousands of schools and organizations by building high-performance backend payment APIs using Laravel and PHP}
+        \resumeItem{Enhanced performance of a critical payment API endpoint for retrieving and processing client financial data by 50\% through MySQL query optimization and tuning}
+        \resumeItem{Accelerated the daily release cycle by 15\% by creating a Microsoft Teams integration to update product management on release deployment statuses}
+        \resumeItem{Improved code quality and team collaboration by writing, reviewing, and refining technical documentation}
+        \resumeItem{Managed daily release cycles using code pipelining tools from Amazon Web Services and GitHub Actions}
+      \resumeItemListEnd
+      
+    \resumeSubSubheading
+      {Software Engineer I}{August 2022 -- January 2023}
+      \resumeItemListStart
+        \resumeItem{Contributed to a 15\% increase in platform growth with a feature enabling the mass import of financial data from external third-party sources to on-ramp new clients}
+        \resumeItem{Achieved 20\% cost savings in GitHub Actions billable time by replacing external API data with mock test data}
+        \resumeItem{Reduced payment processing outages by 10\% by identifying and resolving critical bugs affecting API performance}
+      \resumeItemListEnd
+      
+    \resumeSubheading
+      {University of Miami}{May 2021 -- August 2022}
+      {Application Developer}{}
+      \resumeItemListStart
+        \resumeItem{Boosted the speed of the university library web application by 40\% by upgrading the legacy PHP application to use modern web frameworks Symfony and React}
+        \resumeItem{Eliminated 70\% of data replication and redundancy by engineering MySQL database migrations to enforce data normalization for the pre-existing legacy database}
+        \resumeItem{Deployed web application services and server instances using Microsoft Azure}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Miami}{}
+      {Bachelor of Science in Computer Science}{May 2020}
+  \resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+   \small{\item{
+    \textbf{Microsoft Certified: Azure Fundamentals}{, Microsoft, January 2022}
+   }}
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}
